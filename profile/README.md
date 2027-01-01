@@ -1,4 +1,10 @@
-![](./SNL-logo.png)
+<p align="center">
+  <img
+    src="./assets/lab-header.svg"
+    alt="Systems Neuroscience Lab"
+    width="1000"
+  />
+</p>
 
 ## Intro
 
@@ -12,9 +18,8 @@ Our lab studies the how networks spanning the hippocampus, subiculum, retrosplen
 ## Principal Investigator
 
 **[Prof. Douglas Nitz](https://cogsci.ucsd.edu/people/faculty/douglas-a-nitz.html)**  
-- Professor of Cognitive Science and Neuroscience 
+- Professor of Cognitive Science 
 - Previous Chair of Cognitive Science Department 
-- Affiliated member of Neuroscience
 
 ## Learn More
 
