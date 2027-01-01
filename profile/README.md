@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src=".systems-neuroscience-lab-header-vector.svg"
+    src="./systems-neuroscience-lab-header.svg"
     alt="Systems Neuroscience Lab"
     width="1000"
   />
